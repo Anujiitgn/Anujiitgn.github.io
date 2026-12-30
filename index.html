@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Anuj P Kushwaha | Earth Scientist & Hydrologist</title>
+  <title>Anuj P Kushwaha | Earth Scientist &amp; Hydrologist</title>
+  <meta name="description" content="Anuj Prakash Kushwaha, PhD. Postdoctoral researcher at Texas A&amp;M University working on hydrological modelling, remote sensing, floods, droughts and water resources."/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -77,10 +78,6 @@
     .hero-profile-sub{font-size:.78rem;font-weight:500;color:#34465a;margin-top:.25rem;line-height:1.55}
     .about-body p{font-size:.95rem;line-height:1.9;color:#253545;margin-bottom:.9rem}
     .about-body p:last-child{margin-bottom:0}
-    .hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:1.6rem;padding:1.15rem 1.4rem;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--teal);border-radius:6px;box-shadow:var(--shadow-sm)}
-    .mini-stat .num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--ocean);line-height:1}
-    .mini-stat .num span{color:var(--teal)}
-    .mini-stat .lbl{font-size:.62rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--dim);margin-top:.3rem}
     .hero-social{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;padding-top:1.3rem;border-top:1px solid var(--rule)}
     .hero-soc-btn{display:inline-flex;align-items:center;gap:.42rem;padding:.46rem .92rem;font-size:.75rem;font-weight:500;letter-spacing:.03em;color:var(--ocean);border:1px solid var(--rule);border-radius:20px;text-decoration:none;transition:all .22s;background:#fff}
     .hero-soc-btn svg{color:var(--teal);flex-shrink:0}
@@ -135,6 +132,8 @@
     .pub-tab:hover{color:var(--ocean)}
     .pub-tab.active{color:var(--ocean);border-bottom-color:var(--ocean)}
     .pub-list{display:none}.pub-list.active{display:block}
+    .list-sub{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:500;color:var(--ocean);margin:1.8rem 0 .7rem}
+    .list-sub:first-child{margin-top:0}
     .pub-item{display:flex;gap:1.1rem;padding:1.15rem .9rem;border-bottom:1px solid var(--rule);border-radius:6px;transition:background .2s}
     .pub-item:hover{background:rgba(255,255,255,0.75)}
     .pub-item:last-child{border-bottom:none}
@@ -207,7 +206,7 @@
     .con-detail:hover{border-color:var(--teal);background:rgba(14,124,123,0.04);transform:translateX(2px)}
     .con-icon{width:30px;height:30px;border-radius:7px;background:rgba(26,74,110,0.07);border:1px solid var(--rule);color:var(--ocean);display:flex;align-items:center;justify-content:center;flex-shrink:0}
     .con-icon .icon{width:15px;height:15px}
-    .con-text p{font-size:.78rem;font-weight:500}
+    .con-info .con-text p,.con-text p{font-size:.78rem;font-weight:500;line-height:1.5;margin-bottom:0}
     .con-text small{font-size:.7rem;color:var(--dim)}
     .social-wrap{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.5rem}
     .soc-btn{display:inline-flex;padding:.48rem .88rem;font-size:.71rem;font-weight:500;letter-spacing:.06em;border:1px solid var(--rule);border-radius:4px;color:var(--ocean);text-decoration:none;transition:all .2s}
@@ -237,11 +236,10 @@
       .hero-left{padding:7rem 2rem 3.5rem}
       .hero-left::after{display:none}
       .hero-right{padding:3rem 2rem 4rem}
-      .hero-stats{gap:1.6rem;padding:1rem 1.2rem}
       .tl-grid,.misc-grid,.con-grid{grid-template-columns:1fr;gap:2rem}
       section{padding:4rem 0}
     }
-    @media(max-width:480px){.hero-name{font-size:2.5rem}.hero-stats{gap:1.1rem}.mini-stat .num{font-size:1.7rem}}
+    @media(max-width:480px){.hero-name{font-size:2.5rem}}
   </style>
 </head>
 <body>
@@ -306,12 +304,12 @@
       <path class="stream-b" d="M-40 820 C 150 785, 330 875, 510 835 S 750 780, 860 830"/>
     </svg>
     <p class="hero-eyebrow">
-      <a href="https://www.iitgn.ac.in" target="_blank" rel="noopener">IIT Gandhinagar</a>
+      <a href="https://www.tamu.edu" target="_blank" rel="noopener">Texas A&amp;M University</a>
       <span class="sep">·</span>
-      <a href="https://vmishra.people.iitgn.ac.in/water&climate/" target="_blank" rel="noopener">Water &amp; Climate Lab</a>
+      <a href="https://engineering.tamu.edu/civil/" target="_blank" rel="noopener">Civil &amp; Environmental Engineering</a>
     </p>
     <h1 class="hero-name">Anuj <em>P.</em><br/>Kushwaha</h1>
-    <p class="hero-sub">PhD Scholar · Earth Science · IIT Gandhinagar</p>
+    <p class="hero-sub">Postdoctoral Researcher · Texas A&amp;M University · PhD, IIT Gandhinagar</p>
     <div class="hero-tags">
       <span class="tag">Hydrological Modelling</span>
       <span class="tag">Climate Change</span>
@@ -330,24 +328,17 @@
     <div class="hero-profile fade-up">
       <div class="hero-photo"><img src="photo.jpg" alt="Anuj Prakash Kushwaha"/></div>
       <div>
-        <div class="hero-profile-name">Anuj Prakash Kushwaha</div>
-        <div class="hero-profile-sub">Research Scholar · Dept. of Earth Science<br/>AB-4/326, IIT Gandhinagar, Gujarat</div>
+        <div class="hero-profile-name">Anuj Prakash Kushwaha, PhD</div>
+        <div class="hero-profile-sub">Postdoctoral Researcher<br/>Zachry Department of Civil &amp; Environmental Engineering<br/>Texas A&amp;M University, College Station, TX</div>
       </div>
     </div>
 
     <div class="about-body fade-up">
       <p>I am an Earth Science researcher at the intersection of water resources and sustainable development. My work uses <strong>multi-hydrological modelling</strong> and hydrometeorological analysis — integrating observed, satellite, and reanalysis data — to understand hydrological processes shaped by climate change and human activities.</p>
-      <p>I employ models including <strong>VIC, CLM, Noah-MP, CWatM</strong> and <strong>H08</strong> to quantify the human footprint of irrigation, groundwater abstraction, and reservoir operations on Indian river basins. I have also contributed high-resolution datasets including the <em>Drought Atlas of India</em> and <em>INDmet</em>.</p>
-      <p style="font-size:.85rem;color:var(--dim)">Supervisor: <strong>Prof. Vimal Mishra</strong> · <span style="color:var(--teal);font-weight:500">Thesis Submitted: April 2026</span></p>
+      <p>I employ models including <strong>VIC, CLM, Noah-MP, CWatM</strong> and <strong>H08</strong> to quantify the human footprint of irrigation, groundwater abstraction, and reservoir operations on Indian river basins. At Texas A&amp;M, I work with Prof. Huilin Gao on large-scale hydrological modelling, reservoirs, and satellite remote sensing. I have also contributed high-resolution datasets including the <em>Drought Atlas of India</em> and <em>INDmet</em>.</p>
+      <p style="font-size:.85rem;color:var(--dim)">Postdoctoral mentor: <strong>Prof. Huilin Gao</strong> · PhD advisor: <strong>Prof. Vimal Mishra</strong></p>
     </div>
 
-
-    <div class="hero-stats fade-up">
-      <div class="mini-stat"><div class="num">15</div><div class="lbl">Journal Articles</div></div>
-      <div class="mini-stat"><div class="num">13</div><div class="lbl">Conference Papers</div></div>
-      <div class="mini-stat"><div class="num">6</div><div class="lbl">Datasets &amp; Portals</div></div>
-      <div class="mini-stat"><div class="num">8<span>+</span></div><div class="lbl">Years in Research</div></div>
-    </div>
 
     <div class="hero-social fade-up">
       <a class="hero-soc-btn" href="https://scholar.google.com/citations?user=Q0fVOp4AAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar">
@@ -366,7 +357,7 @@
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
         Scopus
       </a>
-      <a class="hero-soc-btn" href="https://www.linkedin.com/in/anuj-prakash-kushwaha-525082114/" target="_blank" rel="noopener" title="LinkedIn">
+      <a class="hero-soc-btn" href="https://www.linkedin.com/in/anuj-prakash-kushwaha-phd-525082114/" target="_blank" rel="noopener" title="LinkedIn">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         LinkedIn
       </a>
@@ -400,9 +391,10 @@
       <h3>Technical Skills</h3>
       <div class="skill-groups">
         <div><div class="sg-label">Programming</div><div class="sg-tags"><span class="sg-tag">MATLAB</span><span class="sg-tag">Python</span><span class="sg-tag">R</span><span class="sg-tag">LaTeX / Beamer</span></div></div>
-        <div><div class="sg-label">Hydrological Models</div><div class="sg-tags"><span class="sg-tag">VIC</span><span class="sg-tag">CLM</span><span class="sg-tag">Noah-MP</span><span class="sg-tag">CWatM</span><span class="sg-tag">H08</span><span class="sg-tag">SWAT</span><span class="sg-tag">HEC-RAS 2D</span></div></div>
+        <div><div class="sg-label">Hydrological Models</div><div class="sg-tags"><span class="sg-tag">VIC</span><span class="sg-tag">CLM</span><span class="sg-tag">Noah-MP</span><span class="sg-tag">CWatM</span><span class="sg-tag">H08</span><span class="sg-tag">SWAT</span><span class="sg-tag">HEC-RAS 2D</span><span class="sg-tag">CaMa-Flood</span></div></div>
         <div><div class="sg-label">Remote Sensing &amp; GIS</div><div class="sg-tags"><span class="sg-tag">ArcGIS</span><span class="sg-tag">QGIS</span><span class="sg-tag">ENVI</span><span class="sg-tag">ERDAS</span><span class="sg-tag">SNAP</span><span class="sg-tag">Google Earth Engine</span></div></div>
         <div><div class="sg-label">Data &amp; OS</div><div class="sg-tags"><span class="sg-tag">NetCDF</span><span class="sg-tag">CDO</span><span class="sg-tag">Big Data Analysis</span><span class="sg-tag">Linux</span><span class="sg-tag">Inkscape</span><span class="sg-tag">MS Word</span></div></div>
+        <div><div class="sg-label">Earth Observation Data</div><div class="sg-tags"><span class="sg-tag">Landsat</span><span class="sg-tag">Sentinel-1/2</span><span class="sg-tag">MODIS</span><span class="sg-tag">SMAP</span><span class="sg-tag">GRACE</span><span class="sg-tag">GPM</span><span class="sg-tag">Altimetry</span><span class="sg-tag">Scatterometer</span></div></div>
       </div>
     </div>
   </div>
@@ -418,7 +410,7 @@
     <div class="tl-grid">
       <div class="fade-up">
         <h3 class="tl-col">Education</h3>
-        <div class="tl-item"><div class="tl-period">2021 – Present</div><div class="tl-role">Ph.D. in Earth Science &amp; Civil Engineering</div><div class="tl-org">IIT Gandhinagar · CGPA: 10/10</div><div class="tl-desc">Multimodel Assessment of Water Budget and Water Availability in the Indian Sub-Continental River Basins (using VIC, CLM, Noah-MP, CWatM, and H08 hydrological models). Advisor: Dr. Vimal Mishra. <strong style="color:var(--teal)">Thesis Submitted: April 2026.</strong></div></div>
+        <div class="tl-item"><div class="tl-period">2021 – 2026</div><div class="tl-role">Ph.D. in Earth Science</div><div class="tl-org">IIT Gandhinagar · CGPA: 10/10</div><div class="tl-desc">Multimodel Assessment of Water Budget and Water Availability in the Indian Sub-Continental River Basins (using VIC, CLM, Noah-MP, CWatM, and H08 hydrological models). Advisor: Prof. Vimal Mishra. <strong style="color:var(--teal)">Defended: August 2026.</strong></div></div>
         <div class="tl-item"><div class="tl-period">2013 – 2018</div><div class="tl-role">Integrated M.Tech in Geoinformatics Engineering</div><div class="tl-org">Central University of Jharkhand, Ranchi · CGPA: 8.55/10</div><div class="tl-desc">Thesis: Water Level Estimation using C &amp; Ku band Scatterometer.</div></div>
         <div class="tl-item"><div class="tl-period">2010 &amp; 2012</div><div class="tl-role">Secondary &amp; Higher Secondary</div><div class="tl-org">Government City Inter College, Ghazipur, U.P.</div></div>
         <h3 class="tl-col sub">Teaching</h3>
@@ -426,6 +418,8 @@
       </div>
       <div class="fade-up">
         <h3 class="tl-col">Experience</h3>
+        <div class="tl-item"><div class="tl-period">Dec 2026 – Present</div><div class="tl-role">Postdoctoral Researcher</div><div class="tl-org">Texas A&amp;M University, College Station, USA</div><div class="tl-desc">Zachry Department of Civil &amp; Environmental Engineering, with Prof. Huilin Gao. Large-scale hydrological modelling, reservoirs, and water resources using land surface models and satellite remote sensing.</div></div>
+        <div class="tl-item"><div class="tl-period">Aug – Dec 2026</div><div class="tl-role">Research Associate</div><div class="tl-org">IIT Gandhinagar</div><div class="tl-desc">Water &amp; Climate Lab (Prof. Vimal Mishra). Drought monitoring, multi-model hydrological simulation, project reports, and journal papers.</div></div>
         <div class="tl-item"><div class="tl-period">2019 – 2020</div><div class="tl-role">Junior Research Fellow</div><div class="tl-org">IIT Gandhinagar</div><div class="tl-desc">Development of multiple hydrological modelling frameworks for Indian basins.</div></div>
         <div class="tl-item"><div class="tl-period">2018 – 2019</div><div class="tl-role">Geoinformatics Engineer</div><div class="tl-org">Space Application Centre (SAC-ISRO), Ahmedabad</div><div class="tl-desc">National Wetland Inventory &amp; Assessment II (NWIA-II); automated GIS tool development; pan-India quality-check team.</div></div>
         <div class="tl-item"><div class="tl-period">2017 – 2018</div><div class="tl-role">Research Trainee</div><div class="tl-org">Space Application Centre (SAC-ISRO), Ahmedabad</div><div class="tl-desc">River water level estimation using C and Ku-band scatterometers; sensitivity analysis during flood scenarios.</div></div>
@@ -444,20 +438,25 @@
       <h2 class="section-title">Publications</h2>
     </div>
     <div class="pub-tabs">
-      <div class="pub-tab active" onclick="showTab('journals',this)">Journal Articles (15)</div>
-      <div class="pub-tab" onclick="showTab('conferences',this)">Conference Papers (13)</div>
+      <div class="pub-tab active" onclick="showTab('journals',this)">Journal Articles</div>
+      <div class="pub-tab" onclick="showTab('conferences',this)">Conference Papers</div>
+      <div class="pub-tab" onclick="showTab('patents',this)">Patents</div>
     </div>
     <div class="pub-list active" id="journals">
-      <div class="pub-item fade-up"><div class="pub-num">J15</div><div><div class="pub-title">Warming and Rising Sectoral Demand Nearly Double the Population Under Water Stress in Indian River Basins</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, and Mishra, V.</div><div class="pub-journal">Earth's Future · 2026</div><div class="pub-badges"><span class="badge">Under Review</span><span class="badge blue">MS: 2026EF009231</span></div></div></div>
-      <div class="pub-item fade-up"><div class="pub-num">J14</div><div><div class="pub-title">Human-induced Evapotranspiration in Indian Subcontinental River Basins</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, and Mishra, V.</div><div class="pub-journal">JGR: Atmospheres · 2026</div><div class="pub-badges"><span class="badge">Accepted</span><span class="badge blue">DOI: 10.1029/2025JD046274</span><a class="pub-pdf" href="https://doi.org/10.1029/2025JD046274" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
-      <div class="pub-item fade-up"><div class="pub-num">J13</div><div><div class="pub-title">INDmet: A High-Resolution (0.05°) Daily Precipitation and Temperature Dataset for India</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, Chuphal, D.S., and Mishra, V.</div><div class="pub-journal">Scientific Data · 2026</div><div class="pub-badges"><span class="badge">Revision Submitted</span></div></div></div>
+      <div class="list-sub">Under Review &amp; Submitted</div>
+      <div class="pub-item fade-up"><div class="pub-num">R4</div><div><div class="pub-title">Moderate National Rainfall Deficit Masked Severe Regional Droughts during India's 2026 Summer Monsoon</div><div class="pub-authors">Solanki, H., Vegad, U., <strong>Kushwaha, A.P.</strong>, et al.</div><div class="pub-journal">JGR: Atmospheres</div><div class="pub-badges"><span class="badge">Submitted</span></div></div></div>
+      <div class="pub-item fade-up"><div class="pub-num">R3</div><div><div class="pub-title">Integrating SWOT Altimetry with Multi-satellite Observations to Characterise the Unprecedented 2025 Punjab Flood in India</div><div class="pub-authors">Mahto, S.S., Kumar, A., <strong>Kushwaha, A.P.</strong>, Baruah, R.K., Sharma, P.J., and Lal, P.</div><div class="pub-journal">Earth's Future</div><div class="pub-badges"><span class="badge">Under Review</span></div></div></div>
+      <div class="pub-item fade-up"><div class="pub-num">R2</div><div><div class="pub-title">Warming and Rising Sectoral Demand Nearly Double the Population Under Water Stress in Indian River Basins</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, and Mishra, V.</div><div class="pub-journal">Earth's Future</div><div class="pub-badges"><span class="badge">Under Review</span><span class="badge blue">MS: 2026EF009231</span></div></div></div>
+      <div class="pub-item fade-up"><div class="pub-num">R1</div><div><div class="pub-title">INDmet: A High-Resolution (0.05°) Daily Precipitation and Temperature Dataset for India</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, Chuphal, D.S., and Mishra, V.</div><div class="pub-journal">Scientific Data</div><div class="pub-badges"><span class="badge">Revision Submitted</span><a class="pub-pdf" href="https://doi.org/10.5281/zenodo.15430548" target="_blank" rel="noopener">Data ↗</a></div></div></div>
+      <div class="list-sub">Published</div>
+      <div class="pub-item fade-up"><div class="pub-num">J13</div><div><div class="pub-title">Human-induced Evapotranspiration in Indian Subcontinental River Basins</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, and Mishra, V.</div><div class="pub-journal">JGR: Atmospheres, Vol. 131(12), e2025JD046274 · 2026</div><div class="pub-badges"><span class="badge blue">DOI: 10.1029/2025JD046274</span><a class="pub-pdf" href="https://doi.org/10.1029/2025JD046274" target="_blank" rel="noopener">PDF ↗</a><a class="pub-pdf" href="https://zenodo.org/records/18048958" target="_blank" rel="noopener">Data ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J12</div><div><div class="pub-title">Development of Gridded Root-Zone Soil Moisture Product for India, 1981–2024</div><div class="pub-authors">Chuphal, D.S., Abhishek, <strong>Kushwaha, A.P.</strong>, Vangala, G., and Mishra, V.</div><div class="pub-journal">Scientific Data, Vol. 13, 560 · 2026</div><div class="pub-badges"><span class="badge blue">DOI: 10.1038/s41597-026-06940-x</span><a class="pub-pdf" href="https://www.nature.com/articles/s41597-026-06940-x" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J11</div><div><div class="pub-title">Land and Atmospheric Drivers of the 2023 Flood in India</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, Solanki, H., Vegad, U., Mahto, S.S., and Mishra, V.</div><div class="pub-journal">Earth and Space Science, Vol. 11(10), e2024EA003750 · 2025</div><div class="pub-badges"><span class="badge blue">DOI: 10.1029/2024EA003750</span><span class="badge gold">🏆 Most Viewed Paper 2025–26</span><a class="pub-pdf" href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EA003750" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J10</div><div><div class="pub-title">Development of Multimodel-based Hydrologic Outlook for India</div><div class="pub-authors">Tiwari, A.D., <strong>Kushwaha, A.P.</strong>, Sahai, A.K., and Mishra, V.</div><div class="pub-journal">Journal of Hydrometeorology, Vol. 26(3) · 2025</div><div class="pub-badges"><span class="badge blue">DOI: 10.1175/JHM-D-23-0186.1</span><a class="pub-pdf" href="https://journals.ametsoc.org/view/journals/hydr/aop/JHM-D-23-0186.1/JHM-D-23-0186.1.xml" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J9</div><div><div class="pub-title">Improving Streamflow Prediction using Multiple Hydrological Models and Machine Learning Methods</div><div class="pub-authors">Solanki, H., Vegad, U., <strong>Kushwaha, A.P.</strong>, and Mishra, V.</div><div class="pub-journal">Water Resources Research, Vol. 61(1) · 2025</div><div class="pub-badges"><span class="badge blue">DOI: 10.1029/2024WR038192</span><a class="pub-pdf" href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024WR038192" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J8</div><div><div class="pub-title">Dominance of Soil Moisture over Aridity in Explaining Vegetation Greenness across Global Drylands</div><div class="pub-authors">Tripathi, I.M., Mahto, S.S., <strong>Kushwaha, A.P.</strong>, Kumar, R., et al.</div><div class="pub-journal">Science of The Total Environment, Vol. 917, 170482 · 2024</div><div class="pub-badges"><span class="badge blue">DOI: 10.1016/j.scitotenv.2024.170482</span><a class="pub-pdf" href="https://www.sciencedirect.com/science/article/pii/S0048969724006193" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J7</div><div><div class="pub-title">Drought Atlas of India, 1901–2020</div><div class="pub-authors"><strong>Kushwaha, A.P.*</strong>, Chuphal, D.S., Aadhar, S., and Mishra, V.</div><div class="pub-journal">Scientific Data, Vol. 11(1), 7 · 2024</div><div class="pub-badges"><span class="badge blue">DOI: 10.1038/s41597-023-02856-y</span><span class="badge">* Shared First Author</span><a class="pub-pdf" href="https://www.nature.com/articles/s41597-023-02856-y" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
-      <div class="pub-item fade-up"><div class="pub-num">J6</div><div><div class="pub-title">The Pakistan Flood of August 2022: Causes and Implications</div><div class="pub-authors">Nanditha, J.S., <strong>Kushwaha, A.P.</strong>, Singh, R., Malik, I., et al.</div><div class="pub-journal">Earth's Future, Vol. 11(3), e2022EF003230 · 2024</div><div class="pub-badges"><span class="badge blue">DOI: 10.1029/2022EF003230</span><span class="badge gold">🏆 Most Cited Paper Award</span><a class="pub-pdf" href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022EF003230" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
+      <div class="pub-item fade-up"><div class="pub-num">J6</div><div><div class="pub-title">The Pakistan Flood of August 2022: Causes and Implications</div><div class="pub-authors">Nanditha, J.S., <strong>Kushwaha, A.P.</strong>, Singh, R., Malik, I., et al.</div><div class="pub-journal">Earth's Future, Vol. 11(3), e2022EF003230 · 2023</div><div class="pub-badges"><span class="badge blue">DOI: 10.1029/2022EF003230</span><span class="badge gold">🏆 Most Cited Paper Award</span><a class="pub-pdf" href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022EF003230" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J5</div><div><div class="pub-title">Sensitivity Analysis of C &amp; Ku-band Scatterometers for River Water Level Estimation</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, Gupta, P.K., Pradhan, R., and Pandey, A.C.</div><div class="pub-journal">IEEE Transactions on Geoscience and Remote Sensing, Vol. 60 · 2022</div><div class="pub-badges"><span class="badge blue">DOI: 10.1109/TGRS.2022.3187173</span><a class="pub-pdf" href="https://ieeexplore.ieee.org/document/9810303" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J4</div><div><div class="pub-title">Multimodel Assessment of Water Budget in Indian Sub-continental River Basins</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, Tiwari, A.D., Dangar, S., Shah, H., Mahto, S.S., and Mishra, V.</div><div class="pub-journal">Journal of Hydrology, Vol. 603, 126977 · 2021</div><div class="pub-badges"><span class="badge blue">DOI: 10.1016/j.jhydrol.2021.126977</span><a class="pub-pdf" href="https://www.sciencedirect.com/science/article/pii/S0022169421010271" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">J3</div><div><div class="pub-title">Assessment of Runoff Pattern and Relationship to Sediment Yield of Bhagirathi-Alaknanda River Basin</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, Pandey, A.C., and Mahto, S.S.</div><div class="pub-journal">Journal of Geovisualization and Spatial Analysis, Vol. 2(9) · 2018</div><div class="pub-badges"><span class="badge blue">DOI: 10.1007/s41651-018-0016-8</span><a class="pub-pdf" href="https://link.springer.com/article/10.1007/s41651-018-0016-8" target="_blank" rel="noopener">PDF ↗</a></div></div></div>
@@ -479,6 +478,9 @@
       <div class="pub-item fade-up"><div class="pub-num">C2</div><div><div class="pub-title">Multimodel Ensemble Flood Forecast in Narmada River Basin</div><div class="pub-authors">Mishra, V., Tiwari, A.D., <strong>Kushwaha, A.P.</strong>, et al.</div><div class="pub-journal">AGU Fall Meeting, USA · 2021</div></div></div>
       <div class="pub-item fade-up"><div class="pub-num">C1</div><div><div class="pub-title">Occurrence of Contrasting Dry and Wet Extremes in the Course of Sub-monthly Time Scale</div><div class="pub-authors"><strong>Kushwaha, A.P.</strong>, Mahto, S.S., and Mishra, V.</div><div class="pub-journal">AGU Fall Meeting, USA · 2021</div></div></div>
     </div>
+    <div class="pub-list" id="patents">
+      <div class="pub-item fade-up"><div class="pub-num">P1</div><div><div class="pub-title">INDmet: A High-Resolution (0.05°) Daily Precipitation and Temperature Dataset for India</div><div class="pub-badges"><span class="badge">Application in Preparation</span></div></div></div>
+    </div>
   </div>
 </section>
 
@@ -492,12 +494,13 @@
     <div class="aw-grid">
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-plane"/></svg></div><div class="aw-text"><p>IIT Gandhinagar International Travel Grant — AGU</p><small>2023 &amp; 2024</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg></div><div class="aw-text"><p>DST-SERB Travel Grant Awardee — AGU Fall Meeting</p><small>2023</small></div></div>
-      <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div><div class="aw-text"><p>DST Fellowship for PhD at IIT Gandhinagar</p><small>2021 – Present</small></div></div>
+      <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></div><div class="aw-text"><p>DST Fellowship for PhD at IIT Gandhinagar</p><small>2021 – 2026</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-landmark"/></svg></div><div class="aw-text"><p>Conducted 5-day Hydrological Forecast Workshop (VIC + CaMA-Flood) at ACIWRM, Bangalore</p><small>2025</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></div><div class="aw-text"><p>Organizing Committee — 21-Day DST Summer School in Geospatial Science &amp; Technology</p><small>2024</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-gradcap"/></svg></div><div class="aw-text"><p>Certificate in Teaching — IIT Gandhinagar</p><small>Dec. 2023</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg></div><div class="aw-text"><p>Certificate in Scientific Writing — IIT Gandhinagar</p><small>Dec. 2021</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-satellite"/></svg></div><div class="aw-text"><p>M.Tech Dissertation Project Fellow — ISRO Ahmedabad</p><small>2017</small></div></div>
+      <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg></div><div class="aw-text"><p>Quality Check Team Member — National Wetland Inventory (NWIA), ISRO</p><small>2018 – 2019</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-scroll"/></svg></div><div class="aw-text"><p>National Talent Search Exam (NTSE) Scholarship — NCERT</p><small>2008 – 2012</small></div></div>
       <div class="aw-card fade-up"><div class="aw-icon"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></div><div class="aw-text"><p>National Player (Captain, U-19) — Tug of War, Uttar Pradesh State Team</p><small>2013</small></div></div>
     </div>
@@ -508,10 +511,11 @@
 <section id="projects">
   <div class="container">
     <div class="section-head fade-up">
-      <div class="section-label">05 — Funded Work</div>
+      <div class="section-label">05 — Projects &amp; Collaborations</div>
       <h2 class="section-title">Research &amp; Consulting Projects</h2>
     </div>
     <div class="fade-up">
+      <div class="proj-item"><h4>Inter-Sectoral Impact Model Intercomparison Project (ISIMIP)</h4><p>International modelling collaboration · <a href="https://www.isimip.org" target="_blank" rel="noopener" style="color:var(--teal)">isimip.org</a>. Contributed global Noah-MP model simulations as part of the modelling team.</p></div>
       <div class="proj-item"><h4>National Wetland Inventory and Assessment (NWIA-II)</h4><p>PI: Dr. Praveen K. Gupta · Space Applications Centre, SAC-ISRO. Data analysis, modelling, and pan-India wetland geospatial dataset validation.</p></div>
       <div class="proj-item"><h4>Impacts of Climate Variability and Change on Water Resources in the Sabarmati River Basin</h4><p>PI: Dr. Vimal Mishra · Ministry of Water Resources (MoWR). Hydrological sensitivity to climate forcing in a key Indian river basin.</p></div>
       <div class="proj-item"><h4>Assessment of Climate Change over Water Resources in the Indian Region</h4><p>PI: Dr. Vimal Mishra · Ministry of Earth Sciences (MoES). Large-scale multi-model assessment of climate change impacts on Indian water resources.</p></div>
@@ -528,11 +532,29 @@
       <div class="section-label">06 — Research Impact</div>
       <h2 class="section-title">Media Coverage &amp; Impact</h2>
     </div>
+    <div class="list-sub">Human-induced Evapotranspiration Study</div>
+    <div class="media-grid">
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">The Tribune</div><h4>Human-induced moisture losses can overestimate water availability by 50% in India: study</h4><a class="mc-link" href="https://www.tribuneindia.com/news/science-technology/human-induced-moisture-losses-can-overestimate-water-availability-by-50-in-india-study/" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">Research Matters</div><h4>Flawed hydrological models overestimate India's available water by 50%, shows study</h4><a class="mc-link" href="https://researchmatters.in/news/flawed-hydrological-models-overestimate-indias-available-water-50-shows-study" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">IIT IIM Samvaad</div><h4>Human-induced moisture losses can overestimate water availability</h4><a class="mc-link" href="https://iitiimsamvaad.com/2026/06/human-induced-moisture-losses-can-overestimate-water-availability/" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">Ahmedabad Mirror</div><h4>India likely overestimating water availability estimates</h4><a class="mc-link" href="https://www.ahmedabadmirror.com/india-likely-overestimating-water-availability-estimates/81916567.html" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">Millennium Post · Dailyhunt</div><h4>Not accounting human use may overestimate water availability in river basins by over 50%</h4><a class="mc-link" href="https://m.dailyhunt.in/news/india/english/millennium+post-epaper-millpost/not+accounting+human+use+may+overestimate+water+availability+in+river+basins+by+over+50-newsid-n717532178" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">Inshorts</div><h4>Flawed models overestimate India's water availability: study</h4><a class="mc-link" href="https://inshorts.com/en/news/flawed-models-overestimate-india-s-water-availability--study-1782187604066" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">PlanetsWater</div><h4>Flawed hydrological models overestimate India's available water by up to 50%, shows study</h4><a class="mc-link" href="https://www.planetswater.com/flawed-hydrological-models-overestimate-indias-available-water-by-up-to-50-shows-study-researchmattersin-1609099" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+    </div>
+    <div class="list-sub">Drought Atlas of India</div>
     <div class="media-grid">
       <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">DownToEarth</div><h4>Drought Atlas of India coverage — "Dry Spread"</h4><a class="mc-link" href="https://www.downtoearth.org.in/climate-change/dry-spread-94284" target="_blank" rel="noopener">Read Article ↗</a></div></div>
       <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">Mongabay India</div><h4>How droughts and worsening soil health can increase carbon emissions</h4><a class="mc-link" href="https://india.mongabay.com/2024/06/how-droughts-and-worsening-soil-health-can-increase-carbon-emissions/" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+      <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">Sphere India</div><h4>Drought in India: Situation Report 1, March 2024</h4><a class="mc-link" href="https://www.sphereindia.org.in/sites/default/files/2024-05/Drought_in_India__Sitrep-1__18-26-03-2024.pdf" target="_blank" rel="noopener">Read Report ↗</a></div></div>
+    </div>
+    <div class="list-sub">2022 Flood Study</div>
+    <div class="media-grid">
       <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">India Today</div><h4>Climate change to spur extreme weather events in India — IIT Gandhinagar study</h4><a class="mc-link" href="https://www.indiatoday.in/education-today/news/story/climate-change-to-spur-many-extreme-weather-events-in-india-iit-gandhinagar-study-2299244-2022-11-19" target="_blank" rel="noopener">Read Article ↗</a></div></div>
       <div class="mc fade-up"><div class="mc-top"></div><div class="mc-body"><div class="mc-src">NewsRX LLC</div><h4>Pakistan Flood 2022 study — Climate change and extreme events in South Asia</h4><a class="mc-link" href="https://go.gale.com/ps/i.do?id=GALE%7CA768107450&sid=sitemap&v=2.1&it=r&p=AONE&sw=w" target="_blank" rel="noopener">Read Article ↗</a></div></div>
+    </div>
+    <div class="list-sub">Portals Released</div>
+    <div class="media-grid">
       <div class="mc fade-up"><div class="mc-top gold-top"></div><div class="mc-body"><div class="mc-src g"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Portal Released</div><h4>India Drought Monitor Web-Portal — indiadroughtmonitor.in</h4><a class="mc-link" href="https://indiadroughtmonitor.in/index.html" target="_blank" rel="noopener">Visit Portal ↗</a></div></div>
       <div class="mc fade-up"><div class="mc-top gold-top"></div><div class="mc-body"><div class="mc-src g"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Portal Released</div><h4>Experimental Flood Inundation Forecast Portal — Brahmaputra River Basin</h4><a class="mc-link" href="https://sites.google.com/iitgn.ac.in/brahmaputra-forecast-portal" target="_blank" rel="noopener">Visit Portal ↗</a></div></div>
       <div class="mc fade-up"><div class="mc-top gold-top"></div><div class="mc-body"><div class="mc-src g"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Portal Released</div><h4>Taluka Level Drought Atlas Web-Portal — indiadroughtatlas.in</h4><a class="mc-link" href="https://indiadroughtatlas.in/#/" target="_blank" rel="noopener">Visit Portal ↗</a></div></div>
@@ -548,7 +570,7 @@
       <h2 class="section-title">Published Data &amp; Portals</h2>
     </div>
     <div class="port-grid">
-      <a class="port-card fade-up" href="https://indiadroughtatlas.in/#/" target="_blank" rel="noopener"><div class="port-icon"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg></div><h4>Drought Atlas of India</h4><p>Taluka-level interactive geo-web portal — 1901–2020 drought data. Featured in DownToEarth &amp; Mongabay.</p><div class="port-arr">Explore Portal →</div></a>
+      <a class="port-card fade-up" href="https://indiadroughtatlas.in/#/" target="_blank" rel="noopener"><div class="port-icon"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg></div><h4>Drought Atlas of India</h4><p>Taluka-level interactive geo-web portal, now extended to 1901–2025. Featured in DownToEarth &amp; Mongabay.</p><div class="port-arr">Explore Portal →</div></a>
       <a class="port-card fade-up" href="https://indiadroughtmonitor.in/index.html" target="_blank" rel="noopener"><div class="port-icon"><svg class="icon" aria-hidden="true"><use href="#i-droplet"/></svg></div><h4>India Drought Monitor</h4><p>Real-time drought monitoring web portal for India — indiadroughtmonitor.in.</p><div class="port-arr">Explore Portal →</div></a>
       <a class="port-card fade-up" href="https://sites.google.com/iitgn.ac.in/brahmaputra-forecast-portal" target="_blank" rel="noopener"><div class="port-icon"><svg class="icon" aria-hidden="true"><use href="#i-waves"/></svg></div><h4>Brahmaputra Forecast Portal</h4><p>Real-time 2D flood inundation forecast system for the Brahmaputra river basin.</p><div class="port-arr">Explore Portal →</div></a>
       <a class="port-card fade-up" href="https://doi.org/10.5281/zenodo.8280551" target="_blank" rel="noopener"><div class="port-icon"><svg class="icon" aria-hidden="true"><use href="#i-package"/></svg></div><h4>Drought Atlas Dataset</h4><p>High-resolution drought data for India (1901–2020) on Zenodo.</p><div class="port-arr">Download Dataset →</div></a>
@@ -563,14 +585,14 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="section-label">08 — Service</div>
-      <h2 class="section-title">Professional Service</h2>
+      <h2 class="section-title">Professional Service &amp; Training</h2>
     </div>
     <div class="misc-grid">
       <div class="fade-up">
         <div class="misc-h">Peer Reviewer</div>
         <ul class="misc-list">
           <li>JGR: Atmospheres (AGU)</li>
-          <li>Scientific Data (Nature)</li>
+          <li>Scientific Data, Scientific Reports (Nature)</li>
           <li>Frontiers in Water</li>
           <li>IEEE Transactions on Geoscience &amp; Remote Sensing</li>
           <li>Environmental Modelling &amp; Software (Elsevier)</li>
@@ -597,10 +619,40 @@
           <li>Secretary — Earthwise Society, IITGN (2023–2024)</li>
           <li>Founding Member — Earthwise Society, IITGN (2023)</li>
           <li>Editorial Head — Anveshnam Research Society, IITGN (2022–2023)</li>
-          <li>Invited Speaker — Govt. Engineering College, Bharuch (2025)</li>
-          <li>Workshop Lead — 5-day Hydrological Forecast Workshop (VIC + CaMA-Flood), ACIWRM Bangalore (2025)</li>
-          <li>Resource Person — DST Summer School, IITGN (2024)</li>
-          <li>Hands-on Trainer — SAC-ISRO TREES trainees (2019)</li>
+          <li>Editorial/Social Media Team — Green Club, IITGN (2022–2023)</li>
+          <li>Team Captain — Uttar Pradesh Tug of War Team, U-19 (2012–2013)</li>
+        </ul>
+      </div>
+      <div class="fade-up">
+        <div class="misc-h">Invited Talks &amp; Teaching</div>
+        <ul class="misc-list">
+          <li>Talk on Remote Sensing Data Analysis — Govt. Engineering College, Bharuch (2025)</li>
+          <li>5-day Hydrological Forecast Workshop (VIC + CaMa-Flood) — ACIWRM, Bangalore (2025)</li>
+          <li>Lecture and hands-on session — DST Summer School, IITGN (Aug 2024)</li>
+          <li>Remote Sensing &amp; Geoinformatics Basics — SAC-ISRO, TREES trainees (Mar &amp; Jun 2019)</li>
+          <li>Satellite-based Wetland Monitoring — SAC-ISRO, TREES trainees (Apr–May 2019)</li>
+        </ul>
+      </div>
+      <div class="fade-up">
+        <div class="misc-h">Workshops &amp; Training</div>
+        <ul class="misc-list">
+          <li>Remote Sensing-based Evapotranspiration Data for Water Management (Jun 2022)</li>
+          <li>Satellite Observations for Natural Hazards on Small Island Nations (Aug 2021)</li>
+          <li>Google Earth Engine for Land Monitoring (Jun 2021)</li>
+          <li>Droughts and Floods in a Rapidly Changing World — CMCC (Dec 2019)</li>
+          <li>SAR for Landcover Applications — NASA ARSET (Aug 2019)</li>
+          <li>Hyperspectral Remote Sensing — IIRS Dehradun (Jan–Feb 2019)</li>
+          <li>Satellite-based Hydrology &amp; Modelling — SAC-ISRO (Aug 2017)</li>
+          <li>Digital Image Processing — IIT Dhanbad (Dec 2014)</li>
+        </ul>
+      </div>
+      <div class="fade-up">
+        <div class="misc-h">Field Exposure</div>
+        <ul class="misc-list">
+          <li>Sardar Sarovar Dam (2024)</li>
+          <li>Mount Abu Survey Tour, as Teaching Assistant (2024)</li>
+          <li>Andaman &amp; Nicobar Islands (Oct–Nov 2016)</li>
+          <li>Jadugoda Uranium Mines, UCIL (Apr 2016)</li>
         </ul>
       </div>
     </div>
@@ -617,16 +669,17 @@
     <div class="con-grid">
       <div class="con-info fade-up">
         <p>Open to collaborations, research discussions, and opportunities in hydrological modelling, climate data analysis, and water resources science.</p>
-        <a class="con-detail" href="mailto:anuj.k@iitgn.ac.in"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div class="con-text"><p>anuj.k@iitgn.ac.in</p><small>Work Email</small></div></a>
+        <a class="con-detail" href="mailto:anuj.k@tamu.edu"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div class="con-text"><p>anuj.k@tamu.edu</p><small>Work Email · Texas A&amp;M</small></div></a>
+        <a class="con-detail" href="mailto:anuj.k@iitgn.ac.in"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div class="con-text"><p>anuj.k@iitgn.ac.in</p><small>IIT Gandhinagar Email</small></div></a>
         <a class="con-detail" href="mailto:anujkushwaha97@gmail.com"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><div class="con-text"><p>anujkushwaha97@gmail.com</p><small>Personal Email</small></div></a>
-        <div class="con-detail"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div class="con-text"><p>AB-4/326, IIT Gandhinagar</p><small>Palaj, Gandhinagar, Gujarat, India — PIN 382355</small></div></div>
-        <a class="con-detail" href="https://vmishra.people.iitgn.ac.in/water&climate/" target="_blank" rel="noopener"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-landmark"/></svg></span><div class="con-text"><p>Water &amp; Climate Lab</p><small>Prof. Vimal Mishra · IIT Gandhinagar</small></div></a>
+        <div class="con-detail"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><div class="con-text"><p>Texas A&amp;M University</p><small>Zachry Department of Civil &amp; Environmental Engineering, College Station, TX, USA</small></div></div>
+        <a class="con-detail" href="https://vmishra.people.iitgn.ac.in/water&climate/" target="_blank" rel="noopener"><span class="con-icon"><svg class="icon" aria-hidden="true"><use href="#i-landmark"/></svg></span><div class="con-text"><p>Water &amp; Climate Lab</p><small>PhD lab · Prof. Vimal Mishra, IIT Gandhinagar</small></div></a>
         <div class="social-wrap">
           <a class="soc-btn" href="https://scholar.google.com/citations?user=Q0fVOp4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
           <a class="soc-btn" href="https://www.researchgate.net/profile/Anuj-Kushwaha-2" target="_blank" rel="noopener">ResearchGate</a>
           <a class="soc-btn" href="https://orcid.org/0000-0003-3722-5249" target="_blank" rel="noopener">ORCID</a>
           <a class="soc-btn" href="https://www.scopus.com/authid/detail.uri?authorId=57223018535" target="_blank" rel="noopener">Scopus</a>
-          <a class="soc-btn" href="https://www.linkedin.com/in/anuj-prakash-kushwaha-525082114/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="soc-btn" href="https://www.linkedin.com/in/anuj-prakash-kushwaha-phd-525082114/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="soc-btn" href="https://twitter.com/anujprakash08" target="_blank" rel="noopener">Twitter / X</a>
         </div>
       </div>
@@ -640,7 +693,7 @@
         </div>
         <div style="padding:1.3rem 1.5rem;background:var(--ocean);border-radius:8px;color:#fff">
           <div style="font-size:.72rem;font-weight:500;margin-bottom:.45rem;color:var(--foam);letter-spacing:.08em">LATEST PUBLICATION</div>
-          <p style="font-size:.84rem;line-height:1.6;margin-bottom:.5rem">Human-induced Evapotranspiration in Indian Subcontinental River Basins — <em>JGR: Atmospheres</em> · Accepted, 2026</p>
+          <p style="font-size:.84rem;line-height:1.6;margin-bottom:.5rem">Human-induced Evapotranspiration in Indian Subcontinental River Basins — <em>JGR: Atmospheres</em>, 2026</p>
           <a href="https://doi.org/10.1029/2025JD046274" target="_blank" rel="noopener" style="font-size:.73rem;font-weight:500;color:var(--sky);text-decoration:none">Read Paper →</a>
         </div>
       </div>
@@ -651,9 +704,9 @@
 <button id="toTop" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
 
 <footer>
-  <p>© 2025 Anuj Prakash Kushwaha · IIT Gandhinagar · Water &amp; Climate Lab</p>
+  <p>© 2026 Anuj Prakash Kushwaha · Texas A&amp;M University</p>
   <p style="margin-top:.3rem">
-    <a href="mailto:anuj.k@iitgn.ac.in">anuj.k@iitgn.ac.in</a> ·
+    <a href="mailto:anuj.k@tamu.edu">anuj.k@tamu.edu</a> ·
     <a href="https://scholar.google.com/citations?user=Q0fVOp4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
   </p>
 </footer>
